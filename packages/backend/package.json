@@ -13,8 +13,8 @@
     "web-push": "4.0.0"
   },
   "devDependencies": {
-    "@ffflorian/oxfmt-config": "1.5.0",
-    "@ffflorian/oxlint-config": "1.2.1",
+    "@ffflorian/oxfmt-config": "1.5.1",
+    "@ffflorian/oxlint-config": "1.2.2",
     "@types/node": "~26",
     "@types/web-push": "3.6.4",
     "@vitest/coverage-v8": "5.1.2",
