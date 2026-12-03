@@ -1,3 +1,25 @@
+## [1.14.54](https://github.com/ffflorian/sauerteig/compare/v1.14.53...v1.14.54) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** Bump cross-spawn from 7.0.6 to 7.1.2 ([#1538](https://github.com/ffflorian/sauerteig/issues/1538)) ([6f2abc0](https://github.com/ffflorian/sauerteig/commit/6f2abc0f6d1e2358862ce16c00a67923aab6d793))
+* **deps:** Bump mongoose from 9.12.3 to 9.13.1 ([#1534](https://github.com/ffflorian/sauerteig/issues/1534)) [ci skip] ([f2813c6](https://github.com/ffflorian/sauerteig/commit/f2813c62e080f955c7c83ee5523a2108a735836e))
+* **deps:** Bump the nestjs group across 1 directory with 4 updates ([#1529](https://github.com/ffflorian/sauerteig/issues/1529)) [ci skip] ([b9e042f](https://github.com/ffflorian/sauerteig/commit/b9e042f187df77da4752b781679efe8de0d01a68))
+* **deps:** Bump ws from 8.21.0 to 8.23.1 ([#1539](https://github.com/ffflorian/sauerteig/issues/1539)) [ci skip] ([62aec67](https://github.com/ffflorian/sauerteig/commit/62aec6728225932bf7899a0d5baa9542cdcde707))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @types/node from 26.6.6 to 26.6.11 ([#1530](https://github.com/ffflorian/sauerteig/issues/1530)) [ci skip] ([8b1941a](https://github.com/ffflorian/sauerteig/commit/8b1941a12a36d69133134148c762968f90436d27))
+* **deps-dev:** Bump @types/react from 19.3.0 to 19.3.3 ([#1536](https://github.com/ffflorian/sauerteig/issues/1536)) [ci skip] ([722fa6e](https://github.com/ffflorian/sauerteig/commit/722fa6ed9b424f97eb2f27b695b972da1999096e))
+* **deps-dev:** Bump eslint from 10.15.0 to 10.16.0 ([#1535](https://github.com/ffflorian/sauerteig/issues/1535)) [ci skip] ([707cb63](https://github.com/ffflorian/sauerteig/commit/707cb632e2834c637de54659622e43c9967e4d8f))
+* **deps-dev:** Bump lefthook from 2.2.2 to 2.2.4 ([#1537](https://github.com/ffflorian/sauerteig/issues/1537)) [ci skip] ([ae09afb](https://github.com/ffflorian/sauerteig/commit/ae09afb5a87769d27d80cf4e46be24d2f43eb7ec))
+* **deps-dev:** Bump the ffflorian group with 2 updates ([#1541](https://github.com/ffflorian/sauerteig/issues/1541)) [ci skip] ([d610ea3](https://github.com/ffflorian/sauerteig/commit/d610ea3e558352f7f372f186ac5e3042fc06c261))
+* **deps-dev:** Bump the oxc group across 1 directory with 2 updates ([#1527](https://github.com/ffflorian/sauerteig/issues/1527)) [ci skip] ([41600f6](https://github.com/ffflorian/sauerteig/commit/41600f6f8e143aeb7dc63da6e4bdddd5d4885b13))
+* **deps-dev:** Bump the vitest group with 2 updates ([#1528](https://github.com/ffflorian/sauerteig/issues/1528)) [ci skip] ([efd069b](https://github.com/ffflorian/sauerteig/commit/efd069ba9b58280f7cf1ecaa9544877b0166356f))
+* **deps-dev:** Bump vite from 8.3.8 to 8.4.0 ([#1532](https://github.com/ffflorian/sauerteig/issues/1532)) [ci skip] ([07f8c46](https://github.com/ffflorian/sauerteig/commit/07f8c464d64ba2fabc0d05e4e80deab603a12b6d))
+* **deps:** bump yarn to version 4.19.0 ([#1526](https://github.com/ffflorian/sauerteig/issues/1526)) [ci skip] ([8126436](https://github.com/ffflorian/sauerteig/commit/8126436b0d43d565ccdac279c3c537fde172f4b1))
+* Group [@ffflorian](https://github.com/ffflorian) dependency updates ([#1540](https://github.com/ffflorian/sauerteig/issues/1540)) [ci skip] ([a829502](https://github.com/ffflorian/sauerteig/commit/a829502780437a8f91953deb4b9b8394be9fde1c))
+
 ## [1.14.53](https://github.com/ffflorian/sauerteig/compare/v1.14.52...v1.14.53) (2026-11-26)
 
 ### Bug Fixes
