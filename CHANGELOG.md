@@ -1,3 +1,9 @@
+## [1.14.55](https://github.com/ffflorian/sauerteig/compare/v1.14.54...v1.14.55) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** Bump node from 26.13.1-alpine to 26.14.0-alpine ([#1542](https://github.com/ffflorian/sauerteig/issues/1542)) ([6c85f5a](https://github.com/ffflorian/sauerteig/commit/6c85f5a826acd4edc4473bbe51cca4bb00fed08a))
+
 ## [1.14.54](https://github.com/ffflorian/sauerteig/compare/v1.14.53...v1.14.54) (2026-12-03)
 
 ### Bug Fixes
