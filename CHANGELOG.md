@@ -1,3 +1,9 @@
+## [1.14.56](https://github.com/ffflorian/sauerteig/compare/v1.14.55...v1.14.56) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** Bump node from `0b8e30c` to `454d0b0` ([#1543](https://github.com/ffflorian/sauerteig/issues/1543)) ([5706ceb](https://github.com/ffflorian/sauerteig/commit/5706ceb13a1976f63d5e06e17d83f90ef06cbcd5))
+
 ## [1.14.55](https://github.com/ffflorian/sauerteig/compare/v1.14.54...v1.14.55) (2026-12-04)
 
 ### Bug Fixes
