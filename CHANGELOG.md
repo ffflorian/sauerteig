@@ -1,3 +1,22 @@
+## [1.14.57](https://github.com/ffflorian/sauerteig/compare/v1.14.56...v1.14.57) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** Bump mongoose from 9.13.1 to 9.13.2 ([#1549](https://github.com/ffflorian/sauerteig/issues/1549)) ([f66d4d7](https://github.com/ffflorian/sauerteig/commit/f66d4d70538311e74eb7ef9aab929e53a8b379c5))
+
+### Continuous Integration
+
+* **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 ([#1544](https://github.com/ffflorian/sauerteig/issues/1544)) ([ef7f3a1](https://github.com/ffflorian/sauerteig/commit/ef7f3a1733f32744dfecf92f13207951557544d7))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @ffflorian/oxlint-config ([#1545](https://github.com/ffflorian/sauerteig/issues/1545)) ([85cb0bc](https://github.com/ffflorian/sauerteig/commit/85cb0bc99c01ca71b0c2ea9b9d417f4affba8195))
+* **deps-dev:** Bump @testing-library/user-event ([#1547](https://github.com/ffflorian/sauerteig/issues/1547)) ([9954659](https://github.com/ffflorian/sauerteig/commit/9954659365d57c2648a5cc4a718dc40a1906a0f3))
+* **deps-dev:** Bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#1551](https://github.com/ffflorian/sauerteig/issues/1551)) ([dfa9696](https://github.com/ffflorian/sauerteig/commit/dfa9696d3f513bd383cf7cab65d65d0d1f7cd488))
+* **deps-dev:** Bump lefthook from 2.2.4 to 2.3.1 ([#1550](https://github.com/ffflorian/sauerteig/issues/1550)) ([8e27359](https://github.com/ffflorian/sauerteig/commit/8e2735928938154f4e5d47467ef69827cd21a128))
+* **deps-dev:** Bump the oxc group with 2 updates ([#1546](https://github.com/ffflorian/sauerteig/issues/1546)) ([0e1db72](https://github.com/ffflorian/sauerteig/commit/0e1db72ad0e7b5c5c321a40543b884f52bd22232))
+* **deps-dev:** Bump vite from 8.4.0 to 8.4.1 ([#1548](https://github.com/ffflorian/sauerteig/issues/1548)) ([c1a9d2b](https://github.com/ffflorian/sauerteig/commit/c1a9d2ba11d2c4dd15a56c6a6be053bac65581e2))
+
 ## [1.14.56](https://github.com/ffflorian/sauerteig/compare/v1.14.55...v1.14.56) (2026-12-08)
 
 ### Bug Fixes
