@@ -1,3 +1,9 @@
+## [1.14.59](https://github.com/ffflorian/sauerteig/compare/v1.14.58...v1.14.59) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** Bump nginx to 1.31.11 ([dce304e](https://github.com/ffflorian/sauerteig/commit/dce304e8c5705913dced03f35f08a4a2e741c13c))
+
 ## [1.14.58](https://github.com/ffflorian/sauerteig/compare/v1.14.57...v1.14.58) (2026-12-14)
 
 ### Bug Fixes
