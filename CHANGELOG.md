@@ -1,3 +1,22 @@
+## [1.14.60](https://github.com/ffflorian/sauerteig/compare/v1.14.59...v1.14.60) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** Bump helmet from 8.3.0 to 9.0.0 ([#1558](https://github.com/ffflorian/sauerteig/issues/1558)) [ci skip] ([1ffbd68](https://github.com/ffflorian/sauerteig/commit/1ffbd6870cf12e5857f769c5def6726541193158))
+* **deps:** Bump mongoose from 9.13.2 to 9.13.4 ([#1559](https://github.com/ffflorian/sauerteig/issues/1559)) ([f0d3ff6](https://github.com/ffflorian/sauerteig/commit/f0d3ff68e36ebaed81af2504d48f3db1e39432f7))
+* **deps:** Bump semver from 7.7.3 to 7.8.6 ([#1563](https://github.com/ffflorian/sauerteig/issues/1563)) [ci skip] ([11e6069](https://github.com/ffflorian/sauerteig/commit/11e60692acdfe168becbe8150a55611d9a21c734))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @testing-library/user-event ([#1560](https://github.com/ffflorian/sauerteig/issues/1560)) ([06a81be](https://github.com/ffflorian/sauerteig/commit/06a81beec101379c0d212331cf69c934492c03e7))
+* **deps-dev:** Bump @types/node from 26.6.11 to 26.6.12 ([#1561](https://github.com/ffflorian/sauerteig/issues/1561)) ([135c662](https://github.com/ffflorian/sauerteig/commit/135c662c0bf9e966ebbb1bb584243df56ffe4339))
+* **deps-dev:** Bump eslint from 10.16.0 to 10.17.0 ([#1554](https://github.com/ffflorian/sauerteig/issues/1554)) ([4131fc7](https://github.com/ffflorian/sauerteig/commit/4131fc7862909024bde1655f4549688386fddde1))
+* **deps-dev:** Bump jsdom from 31.0.1 to 31.2.0 ([#1562](https://github.com/ffflorian/sauerteig/issues/1562)) ([2691923](https://github.com/ffflorian/sauerteig/commit/26919232ca154e2f0bcd65d9fa551897759fc3b4))
+* **deps-dev:** Bump lefthook from 2.3.1 to 2.3.2 ([#1556](https://github.com/ffflorian/sauerteig/issues/1556)) ([b38ef64](https://github.com/ffflorian/sauerteig/commit/b38ef64e8c64fd8d3a5f951dba005925aa31dd3e))
+* **deps-dev:** Bump semantic-release from 26.0.1 to 26.0.2 ([#1557](https://github.com/ffflorian/sauerteig/issues/1557)) ([6fce421](https://github.com/ffflorian/sauerteig/commit/6fce42151323ff86c680410fd0fc95d3bf2ac408))
+* **deps-dev:** Bump the oxc group across 1 directory with 2 updates ([#1553](https://github.com/ffflorian/sauerteig/issues/1553)) ([2429c88](https://github.com/ffflorian/sauerteig/commit/2429c88d65ca3e236283b99cea9d6f0b29907218))
+* **deps-dev:** Bump vite from 8.4.1 to 8.4.2 ([#1555](https://github.com/ffflorian/sauerteig/issues/1555)) ([47cf47c](https://github.com/ffflorian/sauerteig/commit/47cf47c95a5b3e4929aea30de47dd04cdf22ad7b))
+
 ## [1.14.59](https://github.com/ffflorian/sauerteig/compare/v1.14.58...v1.14.59) (2026-12-15)
 
 ### Bug Fixes
