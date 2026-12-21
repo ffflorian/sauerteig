@@ -1,3 +1,13 @@
+## [1.14.61](https://github.com/ffflorian/sauerteig/compare/v1.14.60...v1.14.61) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** Bump node from 26.15.0-alpine to 26.15.1-alpine ([#1565](https://github.com/ffflorian/sauerteig/issues/1565)) ([192c326](https://github.com/ffflorian/sauerteig/commit/192c3268cae1ecb7fdc7f17e0395f3e67c2052a3))
+
+### Continuous Integration
+
+* add weekly image rebuild ([#1564](https://github.com/ffflorian/sauerteig/issues/1564)) ([303034d](https://github.com/ffflorian/sauerteig/commit/303034db444d07dc9a6471e3c19942c474465c65))
+
 ## [1.14.60](https://github.com/ffflorian/sauerteig/compare/v1.14.59...v1.14.60) (2026-12-17)
 
 ### Bug Fixes
