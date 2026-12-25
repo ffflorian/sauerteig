@@ -2,11 +2,11 @@
   "author": "Florian Imdahl <git@ffflorian.de>",
   "devDependencies": {
     "@ffflorian/oxfmt-config": "1.5.1",
-    "@semantic-release/changelog": "7.0.0",
-    "@semantic-release/git": "11.0.1",
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/git": "12.0.0",
     "lefthook": "2.3.3",
     "oxfmt": "0.83.0",
-    "semantic-release": "26.0.2"
+    "semantic-release": "26.0.3"
   },
   "engines": {
     "node": ">= 26.0"
