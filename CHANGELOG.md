@@ -1,3 +1,27 @@
+## [1.14.62](https://github.com/ffflorian/sauerteig/compare/v1.14.61...v1.14.62) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** Bump mongoose from 9.13.4 to 9.13.6 ([#1573](https://github.com/ffflorian/sauerteig/issues/1573)) [ci skip] ([d84047e](https://github.com/ffflorian/sauerteig/commit/d84047e96741eddb395993dea6ce603145deec90))
+* **deps:** Bump postcss-selector-parser from 7.1.6 to 7.2.1 ([#1579](https://github.com/ffflorian/sauerteig/issues/1579)) [ci skip] ([ee02f0b](https://github.com/ffflorian/sauerteig/commit/ee02f0b63f726a6ef75f9d20c5241c8239674c2b))
+* **deps:** Bump the nestjs group across 1 directory with 3 updates ([#1568](https://github.com/ffflorian/sauerteig/issues/1568)) ([243e9f3](https://github.com/ffflorian/sauerteig/commit/243e9f30177e1d36b730bff0a716554940a8dd83))
+
+### Continuous Integration
+
+* **deps:** Bump ffflorian/actions from 1.30.14 to 1.31.1 ([#1566](https://github.com/ffflorian/sauerteig/issues/1566)) ([f68d810](https://github.com/ffflorian/sauerteig/commit/f68d810cf8aa82b7a343c1bc6e5288904455ba8c))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @types/react from 19.3.3 to 19.3.4 ([#1577](https://github.com/ffflorian/sauerteig/issues/1577)) ([f8c681c](https://github.com/ffflorian/sauerteig/commit/f8c681ca2f058ed62580d54c2ca403e4028ffff8))
+* **deps-dev:** Bump jsdom from 31.2.0 to 31.3.0 ([#1575](https://github.com/ffflorian/sauerteig/issues/1575)) ([184da01](https://github.com/ffflorian/sauerteig/commit/184da01de13b65c9158addb4bd916a08573326be))
+* **deps-dev:** Bump lefthook from 2.3.2 to 2.3.3 ([#1571](https://github.com/ffflorian/sauerteig/issues/1571)) ([0b624af](https://github.com/ffflorian/sauerteig/commit/0b624af7da715eac07a445daed95d6e0ab1313c8))
+* **deps-dev:** Bump the oxc group across 1 directory with 2 updates ([#1567](https://github.com/ffflorian/sauerteig/issues/1567)) ([01a25e3](https://github.com/ffflorian/sauerteig/commit/01a25e3c8ffaa5bb945cc9b2ddf40d2a889cc9f0))
+* **deps-dev:** Bump the semantic-release group across 1 directory with 3 updates ([#1580](https://github.com/ffflorian/sauerteig/issues/1580)) ([9baabea](https://github.com/ffflorian/sauerteig/commit/9baabea653940237e5657298bc534a05ca6e700c))
+* **deps-dev:** Bump tsx from 4.23.15 to 4.23.16 ([#1576](https://github.com/ffflorian/sauerteig/issues/1576)) ([7375cd1](https://github.com/ffflorian/sauerteig/commit/7375cd1994eca6fdab7bd593cfee20adbf3ba3e5))
+* **deps-dev:** Bump typescript from 6.0.3 to 7.1.2 ([#1578](https://github.com/ffflorian/sauerteig/issues/1578)) ([d763f22](https://github.com/ffflorian/sauerteig/commit/d763f2237f9f68d86ff86fed6ebd21fd4b826ce4))
+* **deps-dev:** Bump vite from 8.4.2 to 8.4.4 ([#1572](https://github.com/ffflorian/sauerteig/issues/1572)) ([1651092](https://github.com/ffflorian/sauerteig/commit/1651092dfd0ddfcf5a88dee9e1ded9ecce0e0724))
+* Group semantic-release updates [ci skip] ([5fecdc6](https://github.com/ffflorian/sauerteig/commit/5fecdc62d1043dd9697a74a82cc983e107cf3471))
+
 ## [1.14.61](https://github.com/ffflorian/sauerteig/compare/v1.14.60...v1.14.61) (2026-12-21)
 
 ### Bug Fixes
