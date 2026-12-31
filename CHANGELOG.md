@@ -1,3 +1,15 @@
+## [1.14.63](https://github.com/ffflorian/sauerteig/compare/v1.14.62...v1.14.63) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** Bump the nestjs group with 5 updates ([#1582](https://github.com/ffflorian/sauerteig/issues/1582)) ([2837d92](https://github.com/ffflorian/sauerteig/commit/2837d92b3d57fd965b37fccc3ef5061371d2bf7f))
+
+### Miscellaneous Chores
+
+* **deps-dev:** Bump @vitejs/plugin-react from 6.3.1 to 6.4.0 ([#1584](https://github.com/ffflorian/sauerteig/issues/1584)) ([5f8de41](https://github.com/ffflorian/sauerteig/commit/5f8de41f75773c4e962517bb144f6453cb34b824))
+* **deps-dev:** Bump the oxc group with 2 updates ([#1581](https://github.com/ffflorian/sauerteig/issues/1581)) ([40781ba](https://github.com/ffflorian/sauerteig/commit/40781ba3373a532132819c24bc673ff0d68900fd))
+* **deps-dev:** Bump vite from 8.4.4 to 8.4.6 ([#1583](https://github.com/ffflorian/sauerteig/issues/1583)) ([43982c1](https://github.com/ffflorian/sauerteig/commit/43982c14cf7df0bdd1453e6432d3e7a13b725c89))
+
 ## [1.14.62](https://github.com/ffflorian/sauerteig/compare/v1.14.61...v1.14.62) (2026-12-25)
 
 ### Bug Fixes
