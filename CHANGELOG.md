@@ -1,3 +1,9 @@
+## [1.14.64](https://github.com/ffflorian/sauerteig/compare/v1.14.63...v1.14.64) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** Bump ws from 8.23.1 to 8.23.4 ([#1585](https://github.com/ffflorian/sauerteig/issues/1585)) ([c5c517e](https://github.com/ffflorian/sauerteig/commit/c5c517e2c396409843dadab8052e0e2985cb738f))
+
 ## [1.14.63](https://github.com/ffflorian/sauerteig/compare/v1.14.62...v1.14.63) (2026-12-31)
 
 ### Bug Fixes
